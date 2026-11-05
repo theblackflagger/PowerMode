@@ -35,7 +35,7 @@
 
 <br>
 
-![Color at your cursor, a glow on your words: a burst of confetti above the caret, the last letters glowing, and the ten-key ring rolling out](images/02-cursor.jpg)
+![Color at your cursor, a glow on your words: a burst of confetti above the caret, the last letters glowing, and the ten-key ring rolling out](images/01-cursor.jpg)
 
 Type anywhere on your Mac and a burst of color rises from the cursor. The
 last letters you typed glow, a sky can fill your screen, and every key can
@@ -66,7 +66,7 @@ shortcut or an arrow key, so milestones land where you expect them.
 
 ## A sky over your screen
 
-![A sky over your screen: Snow falling over the whole display while a sentence is typed in Notes](images/03-sky.jpg)
+![A sky over your screen: Snow falling over the whole display while a sentence is typed in Notes](images/02-sky.jpg)
 
 Turn on a sky and the display you type on joins in. **Starfield, Rain, Snow,
 Sunlight, Wind or Fireworks** fills the screen, grows with your typing speed,
@@ -81,7 +81,7 @@ to its Calm variant.
 
 ## Eleven looks. One click each.
 
-![Eleven looks, one click each: Settings ▸ Appearance with the stage typing by itself, the Effect grid, and the Sky row](images/04-looks.jpg)
+![Eleven looks, one click each: Settings ▸ Appearance with the stage typing by itself, the Effect grid, and the Sky row](images/03-looks.jpg)
 
 **Mixed Confetti** (the default), Circle Confetti, Square Confetti, Sparks,
 Tiny Sparks, Fireworks, Star Fireworks, Flames, Rift, Stardust and Gold Dust.
@@ -97,7 +97,7 @@ on the burst, the trail and the milestone ring together.
 
 ## A click under every key
 
-![A click under every key: Settings ▸ Sound with the nine sets, Topre picked, the volume and a line to try it](images/05-sound.jpg)
+![A click under every key: Settings ▸ Sound with the nine sets, Topre picked, the volume and a line to try it](images/04-sound.jpg)
 
 Nine sets: **Oreo, Crystal Purple, Topre, Blue, Brown, Holy Panda, Box Navy
 and Buckling spring**, recorded from real mechanical switches by the Mechvibes
