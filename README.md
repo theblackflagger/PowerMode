@@ -79,9 +79,9 @@ to its Calm variant.
 
 <br>
 
-## Eleven looks. One click each.
+## A look for every mood. One click each.
 
-![Eleven looks, one click each: Settings ▸ Appearance with the stage typing by itself, the Effect grid, and the Sky row](images/03-looks.jpg)
+![A look for every mood, one click each: Settings ▸ Appearance with the stage typing by itself, the Effect grid, and the Sky row](images/03-looks.jpg)
 
 **Mixed Confetti** (the default), Circle Confetti, Square Confetti, Sparks,
 Tiny Sparks, Fireworks, Star Fireworks, Flames, Rift, Stardust and Gold Dust.
@@ -95,9 +95,21 @@ on the burst, the trail and the milestone ring together.
 
 <br>
 
+## Everything else fades away
+
+![Everything else fades away: a Notes window sharp in the middle of a MacBook's screen while the other windows, the Dock and the menu bar are blurred and dimmed, and Spring blossoms drift over the display](images/04-focus.jpg)
+
+Two switches, in **Settings ▸ Appearance** and in the menu. _Blur other windows
+while you type_ puts everything but the window you are typing in softly out of
+focus; _Dim other windows while you type_ darkens it. Use one, or both for the
+deepest focus. They come back a few seconds after your last key, and how dark
+and how long are yours to set in **Settings ▸ General**.
+
+<br>
+
 ## A click under every key
 
-![A click under every key: Settings ▸ Sound with the nine sets, Topre picked, the volume and a line to try it](images/04-sound.jpg)
+![A click under every key: Settings ▸ Sound with the nine sets, Topre picked, the volume and a line to try it](images/05-sound.jpg)
 
 Nine sets: **Oreo, Crystal Purple, Topre, Blue, Brown, Holy Panda, Box Navy
 and Buckling spring**, recorded from real mechanical switches by the Mechvibes
