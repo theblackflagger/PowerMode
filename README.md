@@ -10,15 +10,9 @@
 </h3>
 
 <p align="center">
-  <a href="https://powermode.app">
-    <img src="https://img.shields.io/badge/-Download-e0b64a?style=for-the-badge" alt="Download">
-  </a>
-  <a href="https://powermode.app/changelog">
-    <img src="https://img.shields.io/badge/-Changelog-7057ff?style=for-the-badge" alt="Changelog">
-  </a>
-  <a href="https://github.com/theblackflagger/PowerMode/issues">
-    <img src="https://img.shields.io/badge/-Bugs%20%2F%20Features-2b7fff?style=for-the-badge" alt="Bugs / Features">
-  </a>
+  <a href="https://powermode.app"><img src="https://img.shields.io/badge/-Download-e0b64a?style=for-the-badge" alt="Download"></a>
+  <a href="https://powermode.app/changelog"><img src="https://img.shields.io/badge/-Changelog-7057ff?style=for-the-badge" alt="Changelog"></a>
+  <a href="https://github.com/theblackflagger/PowerMode/issues"><img src="https://img.shields.io/badge/-Bugs%20%2F%20Features-2b7fff?style=for-the-badge" alt="Bugs / Features"></a>
   <img src="https://img.shields.io/badge/macOS-14%2B%20·%20Universal-1c1c1e?style=for-the-badge" alt="macOS 14+, Universal">
 </p>
 
@@ -212,13 +206,7 @@ the [contact page](https://powermode.app/contact) rather than a public issue.
 </p>
 
 <p align="center">
-  <a href="https://x.com/blackflaggerdev">
-    <img src="https://img.shields.io/badge/-@blackflaggerdev-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
-  </a>
-  <a href="https://x.com/tinpirate">
-    <img src="https://img.shields.io/badge/-@tinpirate-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
-  </a>
-  <a href="https://powermode.app/contact">
-    <img src="https://img.shields.io/badge/-Contact-6e6e73?style=for-the-badge" alt="Contact">
-  </a>
+  <a href="https://x.com/blackflaggerdev"><img src="https://img.shields.io/badge/-@blackflaggerdev-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://x.com/tinpirate"><img src="https://img.shields.io/badge/-@tinpirate-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://powermode.app/contact"><img src="https://img.shields.io/badge/-Contact-6e6e73?style=for-the-badge" alt="Contact"></a>
 </p>
